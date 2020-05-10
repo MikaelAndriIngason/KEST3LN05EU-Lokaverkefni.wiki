@@ -1,4 +1,4 @@
-## lokaverkefnið
+## Navigation
 1. [Install and configure server and clients](https://github.com/MikaelAndriIngason/KEST3LN05EU-Lokaverkefni/wiki/1.-Install-and-configure-server-and-clients)
 2. [Static IP address](https://github.com/MikaelAndriIngason/KEST3LN05EU-Lokaverkefni/wiki/2.-Static-IP-address)
 3. [DHCP](https://github.com/MikaelAndriIngason/KEST3LN05EU-Lokaverkefni/wiki/3.-DHCP)
