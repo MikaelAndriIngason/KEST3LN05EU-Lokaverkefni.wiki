@@ -3,6 +3,8 @@ Welcome to the KEST3LN05EU Lokaverkefni wiki!
 To the side or down below are all the link of the sections of the project  
 all the code, configuration and screenshots are there.
 
+***
+
 ## Navigation
 1. [Install and configure server and clients](https://github.com/MikaelAndriIngason/KEST3LN05EU-Lokaverkefni/wiki/1.-Install-and-configure-server-and-clients)
 2. [Static IP address](https://github.com/MikaelAndriIngason/KEST3LN05EU-Lokaverkefni/wiki/2.-Static-IP-address)
